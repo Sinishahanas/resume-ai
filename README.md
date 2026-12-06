@@ -1,3 +1,61 @@
+# ResumeAI – AI-Powered Resume Analyzer & Job Matcher
+
+ResumeAI is an AI-powered web application that analyzes resumes against job descriptions, identifies skill gaps, and generates tailored resumes to improve job relevance and ATS compatibility.
+
+## Features
+
+- **Resume Upload:** Upload PDF resumes (up to 5 MB).
+- **AI Resume Analysis:** Analyze resumes against specific job descriptions.
+- **Match Score:** Get an estimated resume-to-job match score.
+- **Skill Gap Analysis:** Identify matched and missing skills.
+- **Strengths & Improvements:** Receive AI-generated feedback and recommendations.
+- **Tailored Resume Generation:** Generate a job-specific resume based on existing qualifications and experience.
+- **PDF Download:** Download the generated tailored resume. *(Add once implemented.)*
+
+## Tech Stack
+
+- Next.js
+- React.js
+- TypeScript
+- Tailwind CSS
+- Google Gemini API
+- Node.js
+- PDF Parse
+
+## Getting Started
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/Sinishahanas/resume-ai.git
+   ```
+
+2. Navigate to the project:
+   ```bash
+   cd resume-ai
+   ```
+
+3. Install dependencies:
+   ```bash
+   npm install
+   ```
+
+4. Create a `.env.local` file and add your Gemini API key:
+   ```env
+   GEMINI_API_KEY=your_api_key
+   ```
+
+5. Run the development server:
+   ```bash
+   npm run dev
+   ```
+
+6. Open [http://localhost:3000](http://localhost:3000).
+
+## Important Note
+
+ResumeAI uses AI to improve how existing qualifications and experience are presented. It is designed not to invent skills, qualifications, employment history, or projects.
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
